@@ -1,4 +1,4 @@
-# Basket Lane Support Agent
+<img width="1188" height="837" alt="image" src="https://github.com/user-attachments/assets/e61651fe-fc87-40d8-9a76-747ce9a105b8" /><img width="1188" height="837" alt="image" src="https://github.com/user-attachments/assets/0b6641c7-d54f-4519-ac40-9cb1fe31a97f" /><img width="1188" height="837" alt="image" src="https://github.com/user-attachments/assets/eaf7c5d3-153c-4e1e-aa0d-715756647f39" /># Basket Lane Support Agent
 
 An automated customer support agent built for **Basket Lane** (a simulated online store) as part of the **AZ4C Campus Assignment (Level 5)**.
 
@@ -59,3 +59,9 @@ AZ4C.ai-Assignment/
 ├── RESEARCH.md         # Tool selection, testing strategy, prompt injection & safety note
 ├── requirements.txt
 └── README.md
+
+```
+## Output: 
+
+<img width="1188" height="837" alt="demo" src="https://github.com/user-attachments/assets/ace0c334-4f4c-4cc7-a891-0a5714d88325" />
+
