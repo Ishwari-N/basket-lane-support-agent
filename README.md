@@ -1,4 +1,3 @@
-<img width="1188" height="837" alt="image" src="https://github.com/user-attachments/assets/e61651fe-fc87-40d8-9a76-747ce9a105b8" /><img width="1188" height="837" alt="image" src="https://github.com/user-attachments/assets/0b6641c7-d54f-4519-ac40-9cb1fe31a97f" /><img width="1188" height="837" alt="image" src="https://github.com/user-attachments/assets/eaf7c5d3-153c-4e1e-aa0d-715756647f39" /># Basket Lane Support Agent
 
 An automated customer support agent built for **Basket Lane** (a simulated online store) as part of the **AZ4C Campus Assignment (Level 5)**.
 
