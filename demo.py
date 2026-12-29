@@ -1,5 +1,3 @@
-"""Show the support agent in a terminal using the test suite's fictional store."""
-
 import argparse
 import json
 from pathlib import Path
